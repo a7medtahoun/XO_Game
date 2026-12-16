@@ -31,11 +31,6 @@ After X taps a cell, the mark appears on the board and the turn indicator switch
 
 When X completes a line, a result banner shows **"X is win"** and the **X score** goes up by one.
 
-### 6. Draw
-![Draw](screenshots/draw.png)
-
-When the board is full and nobody has a line, the banner announces the draw and the **Draw** counter goes up by one.
-
 ### 7. O Wins
 ![O wins](screenshots/o_win.png)
 
