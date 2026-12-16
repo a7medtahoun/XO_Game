@@ -1,0 +1,17 @@
+import 'package:flutter/material.dart';
+
+class ComputerScreen extends StatefulWidget {
+  const ComputerScreen({super.key});
+
+  @override
+  State<ComputerScreen> createState() => _ComputerScreenState();
+}
+
+class _ComputerScreenState extends State<ComputerScreen> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+     backgroundColor: Color(0xff102121),
+    );
+  }
+}
