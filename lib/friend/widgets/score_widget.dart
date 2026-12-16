@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class ScoreWidget extends StatefulWidget {
   const ScoreWidget({super.key, required this.player, required this.score});
   final String player;
-  final String score;
+  final int score;
   @override
   State<ScoreWidget> createState() => _ScoreWidgetState();
 }
@@ -42,7 +42,7 @@ class _ScoreWidgetState extends State<ScoreWidget> {
             ),
           ),
           Text(
-            widget.score,
+            "${widget.score}",
             style: TextStyle(
               fontSize: 24,
               fontFamily: "second",

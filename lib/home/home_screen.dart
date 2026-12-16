@@ -1,6 +1,5 @@
 
 import 'package:flutter/material.dart';
-import 'package:xogame/computer/computer_screen.dart';
 import 'package:xogame/core/widgets/headline_widget.dart';
 import 'package:xogame/friend/friend_screen.dart';
 import 'package:xogame/home/widget/button_custom_widget.dart';
@@ -32,13 +31,9 @@ class _HomeScreenState extends State<HomeScreen> {
                  HeadlineWidget(title:  "TIC TAC TOE",font: "second", fontsize: 15,),
                 SizedBox(height: 40),
                 IconWidget(),
-                SizedBox(height: 40,),
+                SizedBox(height: 60,),
                 ButtonCustomWidget(title: "Play Vs Friend", ontap: () {
                   Navigator.push(context, MaterialPageRoute(builder: (context)=>FriendScreen()));
-                }),
-                SizedBox(height: 15,),
-                ButtonCustomWidget(title: "Play Vs computer", ontap: () {
-                   Navigator.push(context, MaterialPageRoute(builder: (context)=>ComputerScreen()));
                 }),
               ],
             ),
